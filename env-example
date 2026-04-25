@@ -1,0 +1,54 @@
+# GEMINI API KEY
+
+GEMINI_API_KEY= Gemini_Key
+
+# Azure Blob Storage
+
+AZURE_STORAGE_CONNECTION_STRING=
+AZURE_STORAGE_CONTAINER_NAME=thesis-hybrid-search-subjects
+
+# Azure AI Search
+
+AZURE_SEARCH_ENDPOINT=https://thesis-hybrid-search-ai-search.search.windows.net
+AZURE_SEARCH_ADMIN_KEY=
+AZURE_SEARCH_INDEX_NAME=thesis-hybrid-search-index
+
+# Microsoft AI Foundry
+
+AZURE_OPENAI_ENDPOINT=https://thesis-hybrid-search-foundry.openai.azure.com
+AZURE_OPENAI_API_KEY=
+AZURE_OPENAI_DEPLOYMENT_NAME=gpt-4.1
+AZURE_OPENAI_EMBEDDING_DEPLOYMENT_NAME=text-embedding-ada-002
+AZURE_OPENAI_API_VERSION=2024-10-21
+
+# Azure AI Speech
+
+AZURE_SPEECH_KEY=
+AZURE_SPEECH_REGION=germanywestcentral
+AZURE_SPEECH_DEFAULT_VOICE=en-US-JennyNeural
+
+# PostgreSQL Database
+
+DATABASE_URL=postgresql://thesis_user:thesis_password@localhost:5432/telemetry
+
+# JWT Authentication
+
+JWT_SECRET=supersecret
+
+# Admin Panel Credentials
+
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=TUchemnitz
+
+# Docker Configuration
+
+POSTGRES_USER=thesis_user
+POSTGRES_PASSWORD=thesis_password
+POSTGRES_DB=telemetry
+POSTGRES_PORT=5432
+APP_PORT=3000
+NODE_ENV=development
+
+---
+
+# NEW KEYS WILL APEAR HERE , copy and paste them into your .env file

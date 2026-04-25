@@ -1,0 +1,51 @@
+﻿{
+  "title": "Introduction to Internet of Things",
+  "description": "Learn how connected devices communicate, collect data, and interact through IoT systems. Explains sensor networks, telemetry pipelines, and real-time device communication workflows.",
+  "language": "EN",
+  "topicDomain": "Internet of Things",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Lecture Series"
+    },
+    {
+      "name": "Modality",
+      "value": "Presence"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Nova Gorica"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Slovenian"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Prof. Nika Kranjc"
+    },
+    {
+      "name": "Available Seats",
+      "value": "75"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-06-22"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Thursday, 00:00 - 02:00 CET, 2026-06-25 to 2026-07-16"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/introduction-to-internet-of-things"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@ung.si"
+    }
+  ]
+}

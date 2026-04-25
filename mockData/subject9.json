@@ -1,0 +1,51 @@
+﻿{
+  "title": "Cloud Computing Concepts",
+  "description": "Learn about cloud service models, deployment strategies, and cloud infrastructure fundamentals. Clarifies service models, deployment choices, and reliability basics across real cloud scenarios.",
+  "language": "EN",
+  "topicDomain": "Cloud Computing",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Workshop"
+    },
+    {
+      "name": "Modality",
+      "value": "Presence"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Ruse"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Bulgarian"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Prof. Georgi Dimitrov"
+    },
+    {
+      "name": "Available Seats",
+      "value": "51"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-05-21"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Monday, 00:00 - 02:00 CET, 2026-06-01 to 2026-06-22"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/cloud-computing-concepts"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@uni-ruse.bg"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+﻿{
+  "title": "Ethical Hacking Basics",
+  "description": "Explore penetration testing techniques and the ethical responsibilities of security professionals. Introduces controlled penetration testing techniques with strong emphasis on legal and ethical boundaries.",
+  "language": "EN",
+  "topicDomain": "Cybersecurity",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Seminar"
+    },
+    {
+      "name": "Modality",
+      "value": "Online, Synchronous"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Perpignan Via Domitia"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "French"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Dr. Claire Martin"
+    },
+    {
+      "name": "Available Seats",
+      "value": "78"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-06-26"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Sunday, 00:00 - 02:00 CET, 2026-06-28 to 2026-07-19"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/ethical-hacking-basics"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@univ-perp.fr"
+    }
+  ]
+}

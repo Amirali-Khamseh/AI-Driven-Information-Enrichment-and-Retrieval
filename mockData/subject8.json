@@ -1,0 +1,51 @@
+﻿{
+  "title": "Machine Learning Foundations",
+  "description": "Understand the core algorithms behind machine learning including regression, classification, and clustering. Demonstrates how to select, train, and evaluate baseline models using clear performance metrics.",
+  "language": "EN",
+  "topicDomain": "Machine Learning",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Seminar"
+    },
+    {
+      "name": "Modality",
+      "value": "Hybrid"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Perpignan Via Domitia"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "French"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Dr. Claire Martin"
+    },
+    {
+      "name": "Available Seats",
+      "value": "48"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-05-17"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Friday, 00:00 - 02:00 CET, 2026-05-29 to 2026-06-19"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/machine-learning-foundations"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@univ-perp.fr"
+    }
+  ]
+}

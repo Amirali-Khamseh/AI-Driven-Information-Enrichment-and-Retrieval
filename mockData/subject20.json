@@ -1,0 +1,51 @@
+﻿{
+  "title": "Software Engineering Principles",
+  "description": "Learn best practices for designing, developing, testing, and maintaining high-quality software systems. Focuses on maintainable architecture, testing discipline, and collaborative development standards.",
+  "language": "EN",
+  "topicDomain": "Software Engineering",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Other"
+    },
+    {
+      "name": "Modality",
+      "value": "Hybrid"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Udine"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Italian"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Dr. Luca Bianchi"
+    },
+    {
+      "name": "Available Seats",
+      "value": "84"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-07-04"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Saturday, 00:00 - 02:00 CET, 2026-07-04 to 2026-07-25"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/software-engineering-principles"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@uniud.it"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+﻿{
+  "title": "Introduction to Cybersecurity",
+  "description": "Understand the principles of cybersecurity, common threats, and techniques used to secure systems and networks. Explains common attack vectors, defensive controls, and security-first habits for everyday systems.",
+  "language": "EN",
+  "topicDomain": "Cybersecurity",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Workshop"
+    },
+    {
+      "name": "Modality",
+      "value": "Hybrid"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Craiova"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Romanian"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Dr. Ioana Marinescu"
+    },
+    {
+      "name": "Available Seats",
+      "value": "36"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-05-01"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Sunday, 00:00 - 02:00 CET, 2026-05-17 to 2026-06-07"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/introduction-to-cybersecurity"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@ucv.ro"
+    }
+  ]
+}
