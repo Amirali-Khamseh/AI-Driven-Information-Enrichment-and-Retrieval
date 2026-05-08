@@ -1,0 +1,51 @@
+﻿{
+  "title": "Introduction to Statistics",
+  "description": "Learn statistical concepts such as probability, distributions, hypothesis testing, and data interpretation. Builds intuition for variability, inference, and evidence-based conclusions from data.",
+  "language": "EN",
+  "topicDomain": "Statistics",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Other"
+    },
+    {
+      "name": "Modality",
+      "value": "Online, Asynchronous"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Girona"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Spanish"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Prof. Marta Puig"
+    },
+    {
+      "name": "Available Seats",
+      "value": "69"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-06-14"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Friday, 00:00 - 02:00 CET, 2026-06-19 to 2026-07-10"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/introduction-to-statistics"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@udg.edu"
+    }
+  ]
+}

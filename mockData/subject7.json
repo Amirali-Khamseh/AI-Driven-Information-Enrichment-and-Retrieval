@@ -1,0 +1,51 @@
+﻿{
+  "title": "Python Programming for Beginners",
+  "description": "Start programming with Python by learning variables, control structures, functions, and basic data structures. Builds coding confidence with step-by-step exercises in functions, loops, and problem solving.",
+  "language": "EN",
+  "topicDomain": "Programming",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Lecture Series"
+    },
+    {
+      "name": "Modality",
+      "value": "Online, Asynchronous"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Nova Gorica"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Slovenian"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Prof. Nika Kranjc"
+    },
+    {
+      "name": "Available Seats",
+      "value": "45"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-05-13"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Tuesday, 00:00 - 02:00 CET, 2026-05-26 to 2026-06-16"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/python-programming-for-beginners"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@ung.si"
+    }
+  ]
+}

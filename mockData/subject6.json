@@ -1,0 +1,51 @@
+﻿{
+  "title": "Digital Marketing Essentials",
+  "description": "Gain an overview of digital marketing strategies including SEO, social media marketing, email campaigns, and analytics. Connects channel strategy, campaign execution, and analytics interpretation to measurable growth outcomes.",
+  "language": "EN",
+  "topicDomain": "Marketing",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Atomic Learning Unit"
+    },
+    {
+      "name": "Modality",
+      "value": "Online, Synchronous"
+    },
+    {
+      "name": "Offering University",
+      "value": "Ivan Franko National University of Lviv"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Ukrainian"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Dr. Olena Hrytsenko"
+    },
+    {
+      "name": "Available Seats",
+      "value": "42"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-05-09"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Saturday, 00:00 - 02:00 CET, 2026-05-23 to 2026-06-13"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/digital-marketing-essentials"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@lnu.edu.ua"
+    }
+  ]
+}
