@@ -1,0 +1,51 @@
+﻿{
+  "title": "Introduction to Databases",
+  "description": "Understand relational databases, SQL queries, normalization, and database design principles. Reinforces schema design, query writing, and normalization decisions through practical examples.",
+  "language": "EN",
+  "topicDomain": "Database Systems",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Lecture Series"
+    },
+    {
+      "name": "Modality",
+      "value": "Hybrid"
+    },
+    {
+      "name": "Offering University",
+      "value": "Bialystok University of Technology"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Polish"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Dr. Anna Nowak"
+    },
+    {
+      "name": "Available Seats",
+      "value": "60"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-06-02"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Wednesday, 00:00 - 02:00 CET, 2026-06-10 to 2026-07-01"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/introduction-to-databases"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@pb.edu.pl"
+    }
+  ]
+}
