@@ -1,0 +1,51 @@
+﻿{
+  "title": "Fundamentals of UX Design",
+  "description": "Learn how to design user-centered digital products through research, prototyping, and usability testing. Highlights user research methods, low-fidelity prototyping, and iterative usability improvements.",
+  "language": "EN",
+  "topicDomain": "UX Design",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Atomic Learning Unit"
+    },
+    {
+      "name": "Modality",
+      "value": "Online, Asynchronous"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Banja Luka"
+    },
+    {
+      "name": "Languages",
+      "value": ["English"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Prof. Milica Kovacevic"
+    },
+    {
+      "name": "Available Seats",
+      "value": "57"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-05-29"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Sunday, 00:00 - 02:00 CET, 2026-06-07 to 2026-06-28"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/fundamentals-of-ux-design"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@unibl.org"
+    }
+  ]
+}

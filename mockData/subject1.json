@@ -1,0 +1,51 @@
+﻿{
+  "title": "Introduction to Data Science",
+  "description": "Learn the fundamentals of data science including data analysis, visualization, and basic machine learning techniques. Covers data cleaning workflows, exploratory analysis, and simple model interpretation with hands-on case studies.",
+  "language": "EN",
+  "topicDomain": "Data Science",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Atomic Learning Unit"
+    },
+    {
+      "name": "Modality",
+      "value": "Presence"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Banja Luka"
+    },
+    {
+      "name": "Languages",
+      "value": ["English"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Prof. Milica Kovacevic"
+    },
+    {
+      "name": "Available Seats",
+      "value": "27"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-04-19"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Friday, 00:00 - 02:00 CET, 2026-05-08 to 2026-05-29"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/introduction-to-data-science"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@unibl.org"
+    }
+  ]
+}

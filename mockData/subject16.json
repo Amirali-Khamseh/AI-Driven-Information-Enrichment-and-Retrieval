@@ -1,0 +1,51 @@
+﻿{
+  "title": "Business Analytics Fundamentals",
+  "description": "Understand how organizations use data analysis and dashboards to support business decision-making. Shows how to transform raw data into dashboards and decisions that support business priorities.",
+  "language": "EN",
+  "topicDomain": "Business Analytics",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Atomic Learning Unit"
+    },
+    {
+      "name": "Modality",
+      "value": "Hybrid"
+    },
+    {
+      "name": "Offering University",
+      "value": "Ivan Franko National University of Lviv"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Ukrainian"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Dr. Olena Hrytsenko"
+    },
+    {
+      "name": "Available Seats",
+      "value": "72"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-06-18"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Monday, 00:00 - 02:00 CET, 2026-06-22 to 2026-07-13"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/business-analytics-fundamentals"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@lnu.edu.ua"
+    }
+  ]
+}

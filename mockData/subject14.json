@@ -1,0 +1,51 @@
+﻿{
+  "title": "DevOps Principles and Practices",
+  "description": "Discover the practices that combine software development and IT operations including CI/CD and automation. Explores CI/CD pipelines, automation culture, and deployment reliability in team environments.",
+  "language": "EN",
+  "topicDomain": "DevOps",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Workshop"
+    },
+    {
+      "name": "Modality",
+      "value": "Online, Synchronous"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Craiova"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Romanian"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Dr. Ioana Marinescu"
+    },
+    {
+      "name": "Available Seats",
+      "value": "66"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-06-10"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Tuesday, 00:00 - 02:00 CET, 2026-06-16 to 2026-07-07"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/devops-principles-and-practices"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@ucv.ro"
+    }
+  ]
+}

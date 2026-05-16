@@ -1,0 +1,52 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: thesis-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-thesis_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-thesis_password}
+      POSTGRES_DB: ${POSTGRES_DB:-telemetry}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-thesis_user} -d ${POSTGRES_DB:-telemetry}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - thesis-network
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: thesis-app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-thesis_user}:${POSTGRES_PASSWORD:-thesis_password}@postgres:5432/${POSTGRES_DB:-telemetry}
+      NODE_ENV: ${NODE_ENV:-development}
+      JWT_SECRET: ${JWT_SECRET:-}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-TUchemnitz}
+    ports:
+      - "${APP_PORT:-3000}:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    networks:
+      - thesis-network
+    command: npm run dev
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  thesis-network:
+    driver: bridge

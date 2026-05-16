@@ -1,0 +1,51 @@
+﻿{
+  "title": "Project Management Fundamentals",
+  "description": "Learn the core principles of project management including planning, scheduling, risk management, and stakeholder communication. Emphasizes planning trade-offs, milestone tracking, and communication strategies used in real project teams.",
+  "language": "EN",
+  "topicDomain": "Project Management",
+  "contentLanguage": "English",
+  "geographicScope": "Europe",
+  "contextualScope": "Academic Research",
+  "customMetaDataField": [
+    {
+      "name": "Type",
+      "value": "Other"
+    },
+    {
+      "name": "Modality",
+      "value": "Presence"
+    },
+    {
+      "name": "Offering University",
+      "value": "University of Girona"
+    },
+    {
+      "name": "Languages",
+      "value": ["English", "Spanish"]
+    },
+    {
+      "name": "Teacher / Organizer",
+      "value": "Prof. Marta Puig"
+    },
+    {
+      "name": "Available Seats",
+      "value": "39"
+    },
+    {
+      "name": "Registration Deadline",
+      "value": "2026-05-05"
+    },
+    {
+      "name": "Schedule Information",
+      "value": "Wednesday, 00:00 - 02:00 CET, 2026-05-20 to 2026-06-10"
+    },
+    {
+      "name": "Information Link",
+      "value": "https://alliance.example.org/courses/project-management-fundamentals"
+    },
+    {
+      "name": "Email of course responsible",
+      "value": "courses@udg.edu"
+    }
+  ]
+}
